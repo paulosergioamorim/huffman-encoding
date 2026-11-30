@@ -1,6 +1,5 @@
-.vscode
 compacta
 descompacta
-entrada*
-tests
-*.pdf
+nob
+nob.old
+*.comp
